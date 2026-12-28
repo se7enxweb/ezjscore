@@ -1,3 +1,7 @@
+# 1.8.8 (unreleased)
+- Updated: the packer leaves exp_direct_upload.js out of the page while direct uploads to the bucket are off
+  (file.ini [eZDFSS3Settings] PresignedUploads).
+
 # 1.8.7 (2026-10-29)
 - Updated: every file header and the metadata name the copyright holders as "Copyright (C) 1998 - 2026 Exponential
   Foundation and 7x. All rights reserved."; contributors assign their copyright to both through the CLA.
